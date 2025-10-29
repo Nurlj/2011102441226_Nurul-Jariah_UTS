@@ -1,0 +1,106 @@
+body {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.navbar-brand {
+    font-family: 'Righteous', cursive;
+}
+
+.link a {
+    display: inline-block;
+    margin-top: 20px;
+    margin-right: 10px;
+    color: #333;
+    color: #555;
+}
+
+.form-wrapper {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+    max-width: 980px;
+    margin: 20px auto;
+    padding: 12px;
+}
+
+.form-card {
+    flex: 1 1 60%;
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 16px;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.info-card {
+    flex: 0 0 320px;
+    background: #f8f9fb;
+    border: 1px solid #e1e6ef;
+    padding: 16px;
+    border-radius: 6px;
+}
+
+.form-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.form-table td {
+    padding: 8px 6px;
+    vertical-align: middle;
+}
+
+.form-table label {
+    display: inline-block;
+    width: 140px;
+    font-weight: 600;
+}
+
+.form-table input[type="text"],
+.form-table input[type="email"] {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #cfd8e3;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.btn-submit {
+    background: #2d6cdf;
+    color: #fff;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-submit:hover {
+    opacity: 0.95
+}
+
+.info-card h3 {
+    margin-top: 0
+}
+
+.info-row {
+    margin: 8px 0;
+}
+
+.note {
+    color: #666;
+    font-size: 0.9em;
+    margin-top: 12px
+}
+
+
+@media (max-width: 700px) {
+    .form-wrapper {
+        flex-direction: column;
+        padding: 8px
+    }
+
+    .info-card {
+        flex-basis: auto;
+        width: 100%
+    }
+}

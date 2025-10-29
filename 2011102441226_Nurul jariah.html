@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>INPUT DATA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <div class="form-wrapper">
+
+        <div class="form-card">
+            <form id="pengirimForm" action="proses_input.php" method="post">
+                <table class="form-table">
+                    <tr>
+                        <h2><label for="DATA_INPUT">INPUT DATA</label></h2>
+                    </tr>
+                    <tr>
+                        <td><label for="nama">NAMA LENGKAP</label></td>
+                    </tr>
+                    <td><input placeholder="masukan nama anda"="text" id="nama" name="nama" required></td>
+                    </tr>
+                    </tr>
+                    <tr>
+                        <td><label for="nim">NIM</label></td>
+                    <tr>
+                        <td><input placeholder="2011102441226" type="text" id="nim" name="nim" required></td>
+                    </tr>
+                    </tr>
+                    <tr>
+                        <td><label for="semester">SEMESTER</label></td>
+                    <tr>
+                        <td><input placeholder="1-8" type="text" id="semester" name="semester" required></td>
+                    </tr>
+                    <tr>
+                        <td><label for="program_studi">PROGRAM STUDI</label></td>
+                    <tr>
+                        <td>
+                            <input type="text" id="program_studi" name="program_studi" required>
+                            <label for="program_studi">Pilih Opsi</label>
+                            <select>
+                                <option value="Teknik Informatika">Teknik Informatika</option>
+                                <option value="Sistem Informasi">Sistem Informasi</option>
+                                <option value="Teknologi Informasi">Teknologi Informasi</option>
+                                <option value="Ilmu Komputer">Ilmu Komputer</option>
+                            </select>
+                        </td>
+                    </tr>
+                    </tr>
+                    <tr>
+                        <td><label for="email">EMAIL</label></td>
+                    <tr>
+                        <td><input placeholder="email@example.com" type="email" id="email" name="email" required></td>
+                    </tr>
+                    </tr>
+                    <tr>
+                        <td><input class="btn-submit" type="submit" value="KIRIM DATA"></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <p class="note">isi data mahasiswa dengan benar</p>
+                        </td>
+                    </tr>
+                </table>
+            </form>
+        </div>
+
+        <aside class="info-card">
+            <h3>INFORMASI PENGIRIM</h3>
+            <div class="info-row"><strong>Nama:</strong> <span id="info-nama">-</span></div>
+            <div class="info-row"><strong>NIM:</strong> <span id="info-nim">-</span></div>
+            <div class="info-row"><strong>Semester:</strong> <span id="info-semester">-</span></div>
+            <div class="info-row"><strong>Program Studi:</strong> <span id="info-prodi">-</span></div>
+            <div class="info-row"><strong>Email:</strong> <span id="info-email">-</span></div>
+            <p class="note">Data di atas diperbarui secara langsung saat Anda mengetik.</p>
+
+
+        </aside>
+    </div>
+
+    <script>
+
+        (function () {
+            const mapping = [
+                ['nama', 'info-nama'],
+                ['nim', 'info-nim'],
+                ['semester', 'info-semester'],
+                ['program_studi', 'info-prodi'],
+                ['email', 'info-email']
+            ];
+
+            mapping.forEach(([inputId, infoId]) => {
+                const input = document.getElementById(inputId);
+                const info = document.getElementById(infoId);
+                if (!input || !info) return;
+                const update = () => info.textContent = input.value.trim() || '-';
+                input.addEventListener('input', update);
+
+                update();
+            });
+        })();
+    </script>
+</body>
+
+</html>
